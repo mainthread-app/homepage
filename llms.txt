@@ -13,7 +13,7 @@ Pricing: free while v1 is being built, no credit card required.
 - **Daily priority queue.** Every task is ranked by deadline and importance and sized against your real focus hours. Each task shows why it is in today's queue, and you are warned when you are over capacity.
 - **Nothing slips.** Capture now, plan later. Put a task on hold without losing it or moving its dates.
 - **Delegation.** Hand a task to someone else and keep it visible on your timeline.
-- **Works with Claude.** Connect Claude through MCP to ask what is on today, add a task or move work, under the same rules as the app.
+- **Works with your AI bots.** Mainthread supports MCP. Connect ChatGPT, Claude, OpenAI dots, Claude Duet, Grok Bot or another MCP client so it can ask what is on today, add a task or move work, under the same rules as the app, working from the same priorities you do.
 
 ## How it differs
 

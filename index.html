@@ -133,10 +133,10 @@
         },
         {
           "@type": "Question",
-          "name": "Does Mainthread work with Claude?",
+          "name": "Which AI bots does Mainthread work with?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Connect Claude through MCP to ask what's on today, add a task or move work, under the same rules as the app."
+            "text": "Mainthread supports MCP, so you can connect ChatGPT, Claude, OpenAI dots, Claude Duet, Grok Bot and other MCP clients. They can ask what's on today, add a task or move work, under the same rules as the app."
           }
         },
         {
@@ -304,6 +304,10 @@
   .instead-grid p { margin-top: 8px; color: var(--fg-2); }
   .group-title { margin-top: 48px; font-size: clamp(24px, 3vw, 32px); line-height: 1.15; display: flex; align-items: center; gap: 12px; }
   .group-title .eyebrow { font-family: var(--sans); }
+  .section-sub { margin-top: 20px; max-width: 640px; font-size: 19px; color: var(--fg-2); }
+  .bot-chips { margin-top: 24px; font-size: 14px; align-items: center; }
+  .bot-chips .chip { padding: 6px 14px; }
+  .bot-chips .path { padding: 0 4px; }
   .group-title.second { margin-top: 56px; }
   .group-cards { margin-top: 20px; }
   .chips { display: flex; flex-wrap: wrap; gap: 8px; font-size: 12px; font-weight: 600; }
@@ -373,6 +377,7 @@
   <a href="#top" class="logo">mainthread</a>
   <nav>
     <a href="#how">How it works</a>
+    <a href="#bots">AI bots</a>
     <a href="#faq">FAQ</a>
     <a href="https://run.mainthread.app?referrer=website" class="btn btn-ghost">Log in</a>
   </nav>
@@ -516,9 +521,41 @@
         <div class="mini-row held"><span class="t">Plan half-term trip</span><span class="tag">On hold</span></div>
       </div>
     </div>
+  </div>
+</section>
+
+<section id="bots" class="block wrap">
+  <div class="eyebrow">MCP support</div>
+  <h2 class="section">Your AI bots always know what to do next.</h2>
+  <p class="section-sub">Mainthread manages your incoming tasks and puts them in priority order. Connect your bots through MCP and they work from the same priorities you do.</p>
+  <div class="chips bot-chips">
+    <span class="chip">ChatGPT</span>
+    <span class="chip">Claude</span>
+    <span class="chip">OpenAI dots</span>
+    <span class="chip">Claude Duet</span>
+    <span class="chip">Grok Bot</span>
+    <span class="path">and other MCP clients</span>
+  </div>
+  <div class="grid-auto cols-300" style="margin-top:32px">
     <div class="card">
-      <h4>Works with Claude</h4>
-      <p>Connect Claude through MCP to ask what's on today, add a task or move work, under the same rules as the app.</p>
+      <h4>One incoming queue</h4>
+      <p>New work lands in one place, whether you typed it or a bot added it. Nothing gets lost between chats.</p>
+      <div class="foot mini-stack">
+        <div class="mini-row"><span class="t">Call the plumber</span><span class="tag">Inbox</span></div>
+        <div class="mini-row"><span class="t">Reply to the auditor</span><span class="tag">Inbox</span></div>
+      </div>
+    </div>
+    <div class="card">
+      <h4>Priorities already decided</h4>
+      <p>Deadlines, importance and effort set the order, so a bot doesn't have to guess what matters to you.</p>
+      <div class="foot mini-stack">
+        <div class="mini-row"><span class="t">1 · Renew car insurance</span><span class="tag">Overdue</span></div>
+        <div class="mini-row"><span class="t">2 · Send Q4 plan to the board</span><span class="tag">Due today</span></div>
+      </div>
+    </div>
+    <div class="card">
+      <h4>Ask, add, move</h4>
+      <p>Ask what's on today, add a task or move work, under the same rules as the app.</p>
       <div class="foot mini-stack">
         <div class="bubble-r">What's on today?</div>
         <div class="bubble-l">4 tasks, 5h of your 6h. Insurance is overdue.</div>
@@ -534,7 +571,7 @@
     <details class="faq-item"><summary>What is Mainthread?</summary><p>Mainthread is an AI productivity platform for high performers. It puts work, family and household tasks on one timeline and builds a daily priority queue sized to the hours you actually have.</p></details>
     <details class="faq-item"><summary>How is Mainthread different from a to-do app or a calendar?</summary><p>A to-do app lists what's next but hides deadlines, dependencies and how full your week is. A calendar shows what's booked but can't tell you what matters. Mainthread combines both views and ranks every task so you know what to do today and why.</p></details>
     <details class="faq-item"><summary>How does the daily priority queue work?</summary><p>Mainthread scores every task by deadline, importance and effort, then fills your day up to your real focus hours. Each task shows why it's in the queue, and it warns you when you are over capacity.</p></details>
-    <details class="faq-item"><summary>Does Mainthread work with Claude?</summary><p>Yes. Connect Claude through MCP to ask what's on today, add a task or move work, under the same rules as the app.</p></details>
+    <details class="faq-item"><summary>Which AI bots does Mainthread work with?</summary><p>Mainthread supports MCP, so you can connect ChatGPT, Claude, OpenAI dots, Claude Duet, Grok Bot and other MCP clients. They can ask what's on today, add a task or move work, under the same rules as the app.</p></details>
     <details class="faq-item"><summary>Can I share or hand off tasks to someone else?</summary><p>Yes. You can delegate a task and keep it on your timeline, so you can see who owns it without losing track of it.</p></details>
     <details class="faq-item"><summary>How much does Mainthread cost?</summary><p>Mainthread is free while we build v1. No credit card is required.</p></details>
     <details class="faq-item"><summary>How does Mainthread handle my data and AI providers?</summary><p>Your data stays yours, and you can ask us to delete it at any time. The <a class="link" href="/privacy.html">privacy policy</a> explains exactly what is shared with AI providers.</p></details>
